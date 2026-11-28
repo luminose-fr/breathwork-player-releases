@@ -3,6 +3,27 @@
     <channel>
         <title>Aquilon</title>
         <item>
+            <title>1.6.0</title>
+            <pubDate>Sat, 28 Nov 2026 15:18:44 +0100</pubDate>
+            <sparkle:version>27</sparkle:version>
+            <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<meta charset="utf-8">
+<h2>Aquilon 1.6.0</h2>
+<p><strong>Après cette mise à jour, Aquilon s’ouvre sur l’écran d’accueil, avec ses réglages par défaut.</strong> Vos playlists, vos phases et vos analyses sont intactes : elles se trouvent dans votre bibliothèque. Choisissez « Ouvrir une bibliothèque existante » et sélectionnez-la, puis redonnez l’accès à chaque dossier de musique avec « Reconnecter… » dans Réglages › Bibliothèque. C’est à faire une seule fois : l’identifiant interne de l’app a changé, et macOS lui rattache réglages et autorisations.</p>
+<ul>
+  <li>Une nouvelle bibliothèque reçoit deux modèles de playlist en exemple, Grof® Breathwork et Rebirth. Ils sont aussi proposés sous « Nouveau modèle » dans les réglages.</li>
+  <li>« Ajouter un dossier de musique… » est accessible depuis une bibliothèque vide et depuis le menu Fichier.</li>
+  <li>Le menu Aide ouvre une page qui explique le fonctionnement d’Aquilon, permet d’écrire à l’assistance et affiche les mentions légales.</li>
+  <li>Une playlist se crée simple ou à partir d’un modèle. Le choix d’un nombre de groupes sans modèle est retiré ; les playlists créées ainsi gardent leurs phases.</li>
+  <li>Les textes qui restaient en anglais ou en français quelle que soit la langue sont traduits : erreurs d’analyse, panneaux d’ajout de dossier, rapport d’import.</li>
+  <li>Annuler le nom d’un dossier de musique ne l’ajoute plus, et un ajout qui échoue est signalé.</li>
+</ul>
+]]></description>
+            <sparkle:fullReleaseNotesLink>https://github.com/luminose-fr/breathwork-player-releases/releases/tag/v1.6.0</sparkle:fullReleaseNotesLink>
+            <enclosure url="https://github.com/luminose-fr/breathwork-player-releases/releases/download/v1.6.0/Aquilon-1.6.0.zip" length="294548314" type="application/octet-stream" sparkle:edSignature="Xbhprt/OrIv6Tue4ZoXdBPClr5PTn2Fm3u7YSB9GHEeSunehbxIv53HOf6mf/022gj1T1qNBh7+HUGvFdmLCAQ=="/>
+        </item>
+        <item>
             <title>1.5.2</title>
             <pubDate>Sat, 28 Nov 2026 10:47:47 +0100</pubDate>
             <sparkle:version>26</sparkle:version>
